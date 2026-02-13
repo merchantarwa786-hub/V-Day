@@ -31,11 +31,20 @@ button{
 .heart{
   position:fixed;
   bottom:-20px;
-  font-size:24px;
+  font-size:26px;
   animation:float 4s linear infinite;
 }
 @keyframes float{
   to{bottom:100%;opacity:0}
+}
+
+.dance{
+  font-size:60px;
+  animation:dance 0.6s infinite alternate;
+}
+@keyframes dance{
+  from{transform:rotate(-10deg)}
+  to{transform:rotate(10deg)}
 }
 </style>
 </head>
@@ -66,17 +75,24 @@ button{
 <!-- FINAL -->
 <div id="final" class="hidden">
   <h2>I KNEW YOU’D SAY YES 😌💖</h2>
-  <img src="https://media.giphy.com/media/l0MYB8Ory7Hqefo9a/giphy.gif" width="180">
-  <img src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" width="180">
+
+  <p style="font-style:italic;margin-top:10px">
+    “He knelt to the ground and said,<br>
+    marry me, Juliet” 💍❤️
+  </p>
+
+  <div class="dance">🧸💃🕺🧸</div>
 </div>
 
+<!-- MUSIC -->
 <audio id="music" loop>
-  <source src="https://dl.sndup.net/m7w5/LoveStory.mp3">
+  <source src="lovestory.mp3" type="audio/mpeg">
 </audio>
 
 <script>
 let scale=1;
 const no=document.getElementById("no");
+const music=document.getElementById("music");
 
 function next(){
   page1.classList.add("hidden");
